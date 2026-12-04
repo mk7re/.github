@@ -10,6 +10,7 @@
 - [Ghidra's BSim tutorial](https://ghidra.re/ghidra_docs/GhidraClass/BSim/README.html). Used for finding code from one binary in another one (useful for porting symbols from one game executable to another one).
 
 ### Additional header documentation
+   * [3DS Decompilation Team](https://github.com/ctrdecomp)
    * https://github.com/PabloMK7/EveryFileExplorer/tree/master/MarioKart/MK7
    * https://github.com/kinnay/NintendoClients/wiki/NEX-Protocols
    * https://nintendo-wiki.pretendo.network/docs/ and https://developer.pretendo.network/home (*Mario Kart 7* uses NEX 2)
