@@ -38,7 +38,7 @@
 
 ## Misc. notes
 ### Debugging
-Mario Kart 7 can be used alongside a debugger in both a real 3DS with Luma CFW (recommended), or an emulator capable of connecting to a debugger client. [More info](https://bmaupin.github.io/wiki/other/3ds/3ds-debugging.html).
+Mario Kart 7 can be used alongside a debugger in both a real 3DS with Luma CFW (recommended), or an emulator capable of connecting to a debugger client (such as [Azahar](https://github.com/azahar-emu/azahar/releases)). [More info](https://bmaupin.github.io/wiki/other/3ds/3ds-debugging.html).
 
 > [!IMPORTANT]
 > If using emulators for debugging, make sure that the **CPU JIT** option is **disabled** before starting the game!
