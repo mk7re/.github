@@ -11,6 +11,7 @@
 
 ### Additional header documentation
    * [3DS Decompilation Team](https://github.com/ctrdecomp)
+   * [acnl-decomp lib headers](https://github.com/RedShyGuy/acnl-decomp/tree/master/lib)
    * https://github.com/PabloMK7/EveryFileExplorer/tree/master/MarioKart/MK7
    * https://github.com/kinnay/NintendoClients/wiki/NEX-Protocols
    * https://nintendo-wiki.pretendo.network/docs/ and https://developer.pretendo.network/home (*Mario Kart 7* uses NEX 2)
